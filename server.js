@@ -15,8 +15,10 @@ app.get("/", (req, res) => {
 });
 
 require("./app/routes/product.route.js")(app);
+require("./app/routes/user.route.js")(app);
 
 //set port, listen for requests
 app.listen(3000, () => {
     console.log("server is running on port 3000.");
 });
+
